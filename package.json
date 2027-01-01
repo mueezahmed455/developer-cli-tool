@@ -1,0 +1,17 @@
+{
+  "name": "developer-cli-tool",
+  "version": "1.0.0",
+  "description": "Dependency-free CLI framework and devctl utility using Node v24 native TypeScript",
+  "type": "module",
+  "bin": {
+    "devctl": "./src/cli.ts"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node src/cli.ts --help && node src/cli.ts env check && node src/cli.ts config show"
+  },
+  "license": "MIT"
+}
