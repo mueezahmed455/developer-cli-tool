@@ -1,5 +1,7 @@
 # developer-cli-tool (`devctl`)
 
+[![CI](https://github.com/mueezahmed455/developer-cli-tool/actions/workflows/ci.yml/badge.svg)](https://github.com/mueezahmed455/developer-cli-tool/actions/workflows/ci.yml)
+
 Dependency-free CLI framework and runnable `devctl` utility built with Node.js v24 native erasable TypeScript and standard library modules only. No Commander, Chalk, or runtime npm dependencies.
 
 ## Scope
